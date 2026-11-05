@@ -16,12 +16,12 @@ data:
     password_file /mosquitto/config/password.txt
     
     # MQTTS listener
-    listener 8883
-    protocol mqtt
+    #listener 8883
+    #protocol mqtt
     
-    cafile /etc/ssl/certs/ca-certificates.crt
-    keyfile /mosquitto/certs/tls.key
-    certfile /mosquitto/certs/tls.crt
+    #cafile /etc/ssl/certs/ca-certificates.crt
+    #keyfile /mosquitto/certs/tls.key
+    #certfile /mosquitto/certs/tls.crt
     
     # WS Listener
     listener 9001
@@ -34,4 +34,4 @@ metadata:
   namespace: mosquitto
 data:
   password.txt: |
-    admin:$7$101$tz6arXoVTIHSiOis$msNpyhYVntBTDtPjHeUhr8YAckwsKfQRivH9hm+It7Bn3/1OB2aBHQq+S0n5AZMokqRtv79Rzh5oZMwnnhtXZw==
+    mosquitto:$7$100$2ej05irJ52nvAT4+$YPepIx3tKtAAwbWG52Cw9sIguW/aiFkQheUcRnvGEcTw3r9oCTNI5jQGem9YkU1sWyLUhd/eN7nfaqqJLE1E0Q==
